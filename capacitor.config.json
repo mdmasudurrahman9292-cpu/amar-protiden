@@ -1,0 +1,9 @@
+{
+  "appId": "com.aburayhan.amarpratidin",
+  "appName": "আমার প্রতিদিন",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "plugins": {
+    "LocalNotifications": { "iconColor": "#0F766E" }
+  }
+}
